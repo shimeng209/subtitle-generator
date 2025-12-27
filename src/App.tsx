@@ -9,7 +9,7 @@ import {
   TextStyle,
   SubtitleSettings
 } from './utils/imageUtils';
-import { saveSettings, loadSettings, clearSettings } from './utils/storageUtils';
+import { saveSettings, loadSettings } from './utils/storageUtils';
 
 function App() {
   const [imageFile, setImageFile] = useState<File | null>(null);
